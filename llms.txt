@@ -2,7 +2,7 @@
 
 > Generate millions of landing pages at the edge. Zero origin server. < 50ms response times. Cloudflare Pages, Shopify, and WordPress integrations.
 
-Built by [John Williams](https://itallstartedwithaidea.com) — the system behind [googleadsagent.ai](https://googleadsagent.ai)'s 2.3M+ programmatic landing pages.
+Built by [John Williams](https://itallstartedwithaidea.com) — the system behind [googleadsagent.ai](https://googleadsagent.ai)'s former library of 2.3M+ programmatic landing pages.
 
 ## What It Does
 
@@ -33,9 +33,6 @@ npm run preview
 ## Links
 
 - [GitHub Repository](https://github.com/itallstartedwithaidea/programmatic-seo-engine)
-- [Live Example: Plumber in New York](https://googleadsagent.ai/services/new-york-ny/plumber/)
-- [Live Example: HVAC in Phoenix](https://googleadsagent.ai/services/phoenix-az/hvac/)
-- [Live Example: Pet Supplies Ecommerce](https://googleadsagent.ai/ecommerce/new-york-ny/pet-supplies)
 - [Parent Project: googleadsagent.ai](https://googleadsagent.ai)
 - [Builder: It All Started With A Idea](https://itallstartedwithaidea.com)
 
@@ -52,7 +49,6 @@ No database. No API calls. No origin server. Everything is embedded in the funct
 - Schema.org structured data for AI search integration
 - E-E-A-T compliance with author credentials
 - Tiered indexing preserves crawl budget
-- Google Core Update aligned (Helpful Content, no doorway pages)
 
 ## Integration Options
 
